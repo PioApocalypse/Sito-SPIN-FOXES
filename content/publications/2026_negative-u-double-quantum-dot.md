@@ -1,5 +1,5 @@
 ---
-title: "A Negative-U Double Quantum Dot in a LaAlO<sub>3</sub>/SrTiO<sub>3</sub> Membrane on Silicon"
+title: "A Negative-U Double Quantum Dot in a LaAlO3/SrTiO3 Membrane on Silicon"
 doi: '10.48550/arXiv.2611.27428'
 date: 2026-12-17T12:00:18+02:00
 year: '2026'
