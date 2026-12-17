@@ -1,3 +1,4 @@
+@use "sass:color";
 .call {
   position: relative;
   overflow: hidden;
@@ -39,7 +40,7 @@
     font-weight: bold;
   }
   svg {
-    fill: lighten($secondary, 40%);
+    fill: color.adjust($secondary, $lightness: 40%);
     position: absolute;
     bottom: -9px;
     right: 0;

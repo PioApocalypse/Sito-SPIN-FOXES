@@ -1,6 +1,7 @@
+@use "sass:color";
 .header {
   color: $primary;
-  background-color: darken($navbar, 10%);
+  background-color: color.adjust($navbar, $lightness: -10%);
   display: flex;
   justify-content: space-between;
   align-items: center;
