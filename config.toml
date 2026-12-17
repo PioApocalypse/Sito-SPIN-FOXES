@@ -81,7 +81,7 @@ ignoreLogs = ['warning-goldmark-raw-html'] # Sopprime warn 'Raw HTML omitted whi
 
 [security]
 [security.exec]
-  allow = ['^asciidoctor$'] # allow asciidoctor
+  allow = ['^asciidoctor$', '^sass$'] # allow asciidoctor
 
 [markup.goldmark.renderer]
   unsafe = true # allow raw HTML rendering
