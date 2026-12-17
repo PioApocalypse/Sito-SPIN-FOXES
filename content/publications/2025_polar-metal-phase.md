@@ -9,7 +9,7 @@ weight: 9
 authors: 'A. Sambri, Y. Chen, F. Mazzola, E. Di Gennaro, A. Rubano, M. Rath, D. Paparo, M. Caputo, A. Chikina, D. Kumar, V. N. Strocov, M. Salluzzo, F. Miletto Granozio'
 copyright: 'American Chemical Society'
 openaccess: true
-pubImage: 'https://pubs.acs.org/cms/10.1021/acs.nanolett.5c03409/asset/images/large/nl5c03409_0005.jpeg'
+pubImage: 'https://acs.silverchair-cdn.com/acs/content_public/journal/nalefd/25/36/10.1021_acs.nanolett.5c03409/2/m_nl5c03409_0006.svg'
 ---
 
 For years, itinerant charge carriers in ferroelectric insulators were believed to completely quench ferroelectricity. Recent breakthroughs,
